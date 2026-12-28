@@ -1,0 +1,63 @@
+CapyCursor (豚豚)
+Copyright 2026 Rry
+
+This product is licensed under the Apache License, Version 2.0
+(see the LICENSE file in the repository root).
+
+================================================================================
+中文归属与授权说明（依据 Apache License 2.0 第 4(d) 条）
+================================================================================
+
+1. 版权与开源协议
+   CapyCursor（豚豚）由作者 Rry 开发并维护，依据项目根目录的 LICENSE 文件
+   （Apache License, Version 2.0）开源。
+   你可以自由用于个人学习、研究以及商业用途，也可以修改与再分发；分发时请保留
+   本软件的原始版权声明、LICENSE 文件与本 NOTICE 文件，并对修改过的文件作出说明。
+
+2. 内置本机引擎授权说明（HiveNex）
+   本仓库 engine/ 目录内嵌的本机助理引擎源自作者 Rry 开发的 HiveNex 项目，并针对
+   CapyCursor 增加了日报材料与回复语言偏好等集成适配。
+   作为 HiveNex 与 CapyCursor 的同一著作权人，作者 Rry 明确授权：随 CapyCursor 一同
+   分发的该内置引擎副本，统一遵循本仓库根目录的 Apache License 2.0 协议使用、修改与
+   分发。如从 HiveNex 独立仓库单独获取或使用 HiveNex，仍遵循该独立仓库自身的协议条款。
+
+3. 商标与品牌保护（依据 Apache License 2.0 第 6 条）
+   本协议不授予使用“CapyCursor”“豚豚”“HiveNex”名称、图标或品牌标识的商标权利
+   （除合理说明作品来源和复制本 NOTICE 内容外）。对外分发修改版或衍生产品时，请更换
+   产品名称与图标，避免让用户误认为属于原作者官方发布版本。
+
+4. 第三方开源组件
+   本项目及随附发行版包含若干第三方开源软件组件，各组件版权归其各自作者所有，并遵守
+   各自兼容 Apache-2.0 的开源许可证。完整清单与许可证说明见 THIRD-PARTY-NOTICES.md。
+
+================================================================================
+English Notice (per Apache License 2.0, Section 4(d))
+================================================================================
+
+1. License & Attribution
+   CapyCursor is developed by Rry and licensed under the Apache License,
+   Version 2.0 (see LICENSE in the repository root). You may freely use,
+   modify, and redistribute this software for personal or commercial purposes,
+   provided that you retain copyright notices, LICENSE, and this NOTICE, and
+   state significant changes made to modified files.
+
+2. Bundled Local Engine (HiveNex)
+   The local assistant engine under engine/ is derived from HiveNex, also
+   authored by Rry, with CapyCursor-specific adaptations for daily report
+   sources and reply language preferences.
+   As the copyright holder of both projects, Rry licenses the bundled engine
+   copy distributed with CapyCursor under the Apache License 2.0 of this
+   repository. Standalone distributions obtained from the separate HiveNex
+   repository remain governed by that repository's own license terms.
+
+3. Trademarks (per Apache License 2.0, Section 6)
+   This license does not grant permission to use the trade names, trademarks,
+   service marks, or product names of "CapyCursor", "豚豚", or "HiveNex",
+   except as required for reasonable and customary use in describing the origin
+   of the work and reproducing the content of this NOTICE file. Modified
+   distributions should use a distinct name and icon.
+
+4. Third-Party Components
+   Third-party open-source dependencies remain under their respective licenses
+   listed in THIRD-PARTY-NOTICES.md. Other product names and trademarks belong
+   to their respective owners and are used for identification purposes only.

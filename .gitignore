@@ -1,0 +1,42 @@
+# ── 编译产物与运行缓存（仅排除根目录，避免误伤 engine/node_modules/playwright-core/bin/）──
+/bin/
+/obj/
+*.exe.bak
+*.bak
+*.tmp
+*.temp
+*.log
+*.dmp
+
+# ── 发行打包、历史回退备份与上传用临时视频（成品请在 GitHub Releases 发布）──
+/dist/
+
+# ── 内部宣传制作工程与原始大体积视频（约 5 GB，不进源码仓库）──
+/宣传预览/
+
+# ── 内部开发验收文档与过程对比截图（主页精选展示图已放在 docs/images/）──
+/UI预览/
+/功能与双语验收.md
+/审查与验收.md
+/自动任务调研与验收.md
+
+# ── 运行底座与根目录依赖（注意：保留 engine/node_modules/playwright-core/ 供引擎网页操作使用）──
+engine/node.exe
+/node_modules/
+__pycache__/
+*.pyc
+*.pyo
+
+# ── 编辑器、系统与个人配置 ─────────────────────────────────────
+.vs/
+.vscode/
+.idea/
+.workbuddy/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.user
+*.suo
+*.swp
+*.swo
+*~
