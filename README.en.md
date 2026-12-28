@@ -30,7 +30,7 @@
 
 ## 28-Second Demo Video
 
-https://github.com/user-attachments/assets/f3205faf-eec3-456b-b0e3-68d81e5b645e
+https://github.com/user-attachments/assets/fc376352-bc00-43b7-97ae-5cb5d8e30de7
 
 ---
 
