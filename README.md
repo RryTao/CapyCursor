@@ -28,7 +28,9 @@
   <img src="docs/images/hero-zh.jpg" alt="豚豚 CapyCursor — 鼠标去哪，AI 就跟到哪" width="900" />
 </p>
 
-<!-- 宣传视频位置：以后上传到 GitHub 后，点网页右上角编辑本页，把本地 dist\GitHub上传用视频\豚豚-晴空蓝-豚豚跟上-GitHub版.mp4 拖到这行位置，就会自动变成带声音的高清播放器（拖完可删掉这行注释）。 -->
+## 28 秒看懂豚豚（点击播放有声演示）
+
+https://github.com/user-attachments/assets/f3205faf-eec3-456b-b0e3-68d81e5b645e
 
 ---
 

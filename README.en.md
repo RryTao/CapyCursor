@@ -28,7 +28,9 @@
   <img src="docs/images/hero-en.jpg" alt="CapyCursor — My AI pet follows my cursor" width="540" />
 </p>
 
-<!-- Demo video slot: after pushing to GitHub, edit this file on GitHub and drag dist/GitHub上传用视频/CapyCursor-Promo-English-GitHub.mp4 (or 豚豚-晴空蓝-豚豚跟上-GitHub版.mp4) right here to embed a playable HD video with audio. -->
+## 28-Second Demo Video
+
+https://github.com/user-attachments/assets/f3205faf-eec3-456b-b0e3-68d81e5b645e
 
 ---
 
